@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>HAC Studios Survey Form</title>
+  </head>
+  <body>
+    <h1 id="title">HAC Studios Survey Form</h1>
+    <p id="description">Tell me what you like about my creative work!</p>
+    <form id="survey-form">
+      <label id="name-label" for="name">Name: </label>
+      <input id="name" type="text" required placeholder="Keith Hayden"><br>
+      <label id="email-label">
+        Email: <input id="email" type="email" required placeholder="example@email.com">
+      </label>
+      <br>
+      <label for="number" id="number-label">Age (optional):</label>
+      <input id="number" type="number" min="10" max="110" placeholder="23">
+      <br>
+      <br>
+      <label for="dropdown">Which option best describes you?</label>
+      <br>
+      <select id="dropdown">
+        <option value="reader">Reader</option>
+        <option value="writer">Writer</option>
+        <option value="artist">Artist</option>
+        <option value="coder">Coder</option>
+      </select>
+      <br>
+      <fieldset>
+        <legend>Would you recommend keithhayden.net?</legend>
+        <label for="yes-option">Yes</label>
+        <input type="radio" id="yes-option" name="recommend" value="yes" checked>
+        <label for="no-option">No</label>
+        <input type="radio" id="no-option" name="recommend" value="no">
+      </fieldset>
+      <fieldset>
+        <legend>What do you enjoy most about keithhayden.net? (Check all that apply)</legend>
+        <label for="fiction">Fiction</label>
+        <input id="fiction" type="checkbox" name="enjoy" value="fiction" checked>
+        <label for="respect">Respect the hustle</label>
+        <input id="respect" type="checkbox" name="enjoy" value="respect">
+        <label for="personal">Personalized emails</label>
+        <input id="personal" type="checkbox" name="enjoy" value="personal">
+        <label for="creativity">General creativity</label>
+        <input id="creativity" type="checkbox" name="enjoy" value="creativity">
+      </fieldset>
+      <label for="comments">Additional comments?</label>
+      <br>
+      <textarea id="comments" rows="10" cols="40"></textarea>
+      <br>
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>
